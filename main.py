@@ -3,8 +3,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "$48,420 next Friday: $571M spot-ETF inflows ended six outflow weeks, "
-    "so steady ETF bids absorb sellers below $48k resistance."
+    "$48,420 next Friday: $571M spot-ETF inflows to Dec 11 (~12k BTC) "
+    "ended six outflow weeks; that bid reclaims $48k, offers cap the move."
 )
 
 
