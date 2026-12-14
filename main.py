@@ -1,3 +1,5 @@
+"""Write one Bitcoin prediction line for the make.fun bounty."""
+
 from pathlib import Path
 
 ENTRY = (
@@ -7,6 +9,7 @@ ENTRY = (
 
 
 def main() -> None:
+    assert len(ENTRY) <= 160
     for target in (Path("/output/entry.txt"), Path("output/entry.txt")):
         try:
             target.parent.mkdir(parents=True, exist_ok=True)
